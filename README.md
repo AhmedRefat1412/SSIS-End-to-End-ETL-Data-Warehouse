@@ -6,6 +6,8 @@ The pipeline handles data cleansing, validation, duplicate removal, error handli
 
 ## Architecture
 
+![SSIS ETL Data Warehouse Architecture](https://github.com/AhmedRefat1412/SSIS-End-to-End-ETL-Data-Warehouse/blob/main/SSIS%20ETL%20Data%20Warehouse%20Flowchart.png?raw=true)
+
 ```text
              sales.csv
                  |
